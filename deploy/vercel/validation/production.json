@@ -1,0 +1,87 @@
+{
+  "url": "https://motorlab-diagnosis.vercel.app",
+  "cases": [
+    {
+      "request": {
+        "sample_id": "N15_M07_F10_KA09_1",
+        "drop_vibration": false,
+        "drop_current": false
+      },
+      "summary": {
+        "n_windows": 15,
+        "n_accepted": 13,
+        "n_inspection": 2,
+        "majority_class_of_accepted_windows": "outer_ring",
+        "vote_counts": {
+          "outer_ring": 13
+        },
+        "recording_status": "prediction"
+      },
+      "routes": {
+        "fusion_masked": 15
+      },
+      "seconds": 0.5
+    },
+    {
+      "request": {
+        "sample_id": "N15_M07_F10_KA09_1",
+        "drop_vibration": true,
+        "drop_current": false
+      },
+      "summary": {
+        "n_windows": 15,
+        "n_accepted": 15,
+        "n_inspection": 0,
+        "majority_class_of_accepted_windows": "inner_ring",
+        "vote_counts": {
+          "inner_ring": 15
+        },
+        "recording_status": "prediction"
+      },
+      "routes": {
+        "cnn_cur": 15
+      },
+      "seconds": 0.281
+    },
+    {
+      "request": {
+        "sample_id": "N15_M07_F10_KA09_1",
+        "drop_vibration": false,
+        "drop_current": true
+      },
+      "summary": {
+        "n_windows": 15,
+        "n_accepted": 14,
+        "n_inspection": 1,
+        "majority_class_of_accepted_windows": "outer_ring",
+        "vote_counts": {
+          "healthy": 1,
+          "outer_ring": 13
+        },
+        "recording_status": "prediction"
+      },
+      "routes": {
+        "cnn_vib": 15
+      },
+      "seconds": 0.391
+    },
+    {
+      "request": {
+        "sample_id": "N15_M07_F10_KA09_1",
+        "drop_vibration": true,
+        "drop_current": true
+      },
+      "summary": {
+        "n_windows": 15,
+        "n_accepted": 0,
+        "n_inspection": 15,
+        "majority_class_of_accepted_windows": null,
+        "recording_status": "inspection_required"
+      },
+      "routes": {
+        "none": 15
+      },
+      "seconds": 0.234
+    }
+  ]
+}

@@ -21,3 +21,7 @@ __pycache__/
 *.zip
 dist/
 build/
+
+# Hosted model exports and attributed example windows
+!deploy/vercel/assets/*.npz
+.vercel/

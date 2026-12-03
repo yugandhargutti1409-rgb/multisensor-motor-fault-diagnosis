@@ -1,0 +1,8 @@
+{
+  "production_url": "https://motorlab-diagnosis.vercel.app",
+  "deployment_id": "dpl_62VfuJes2nbd8i1JGKVwzjNwh4gT",
+  "source": "deploy/vercel",
+  "runtime": "ONNX Runtime CPU",
+  "production_checks": "health, catalog, all four sensor states, Chrome clean and current-missing fallback",
+  "test_suite": "92 passed; one socket-restricted test subsequently passed in the full 8-test web module with socket access"
+}

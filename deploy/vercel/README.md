@@ -1,0 +1,9 @@
+# MotorLab on Vercel
+
+Deploy this directory as the project root. Static files are in `public/`; Python functions in `api/` perform live ONNX inference using the exported study models. No training runs in production.
+
+The 18 bundled examples are derived from held-out Paderborn recordings. See `ATTRIBUTION.md`. Custom Paderborn `.mat` uploads are limited to 2.9 MiB to accommodate the serverless request limit; use the local app for larger recordings. Uploaded files are processed online in temporary storage and discarded after parsing.
+
+Run `scripts/prepare_vercel.py` from the research workspace to regenerate exports. `scripts/verify_vercel.py` compares all 18 examples across four sensor states against the original PyTorch bundle. The initial validation covered 72 cases and 1,080 window decisions with zero decision mismatches and maximum probability error below 0.000001.
+
+This is an experimental laboratory-data demonstrator. Sensor dropout is simulated; scores do not establish reliable uncertainty for industrial maintenance.

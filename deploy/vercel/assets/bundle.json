@@ -1,0 +1,426 @@
+{
+  "standardizer": {
+    "mean": [
+      0.0121324392076419,
+      -0.026410536078119606,
+      0.011445134685842488
+    ],
+    "std": [
+      0.2474450251052159,
+      1.5672415677159282,
+      1.5788997609485527
+    ],
+    "n_fit": 10584
+  },
+  "quality": {
+    "cfg": {
+      "flat_std_rel": 0.001,
+      "max_const_run_frac": 0.05,
+      "clip_frac": 0.01,
+      "rms_margin": 2.0,
+      "rms_quantiles": [
+        0.001,
+        0.999
+      ]
+    },
+    "L": 4096,
+    "ref": {
+      "vib": {
+        "median_std": [
+          0.19164320018855296
+        ],
+        "rms_lo": [
+          0.07275200139691547
+        ],
+        "rms_hi": [
+          0.5295814732074277
+        ]
+      },
+      "cur": {
+        "median_std": [
+          1.7183832217062958,
+          1.7274144267282836
+        ],
+        "rms_lo": [
+          0.7274203003396547,
+          0.7546296013023068
+        ],
+        "rms_hi": [
+          1.8483473575539628,
+          1.8603531673504037
+        ]
+      }
+    }
+  },
+  "policy": {
+    "routes": {
+      "both": "fusion_masked",
+      "vib_only": "cnn_vib",
+      "cur_only": "cnn_cur"
+    },
+    "temperatures": {
+      "fusion_masked@both": 1.8496006429480878,
+      "cnn_vib@vib_only": 3.4625180721093476,
+      "cnn_cur@cur_only": 2.0170108596677023
+    },
+    "thresholds": {
+      "both": 0.5,
+      "vib_only": 0.4,
+      "cur_only": 0.5
+    },
+    "conflict_enabled": false,
+    "conflict_conf": 0.9,
+    "selection_log": {
+      "route_scores": {
+        "both": {
+          "fusion_std": 0.6400511099513942,
+          "fusion_masked": 0.6614737458213237
+        },
+        "vib_only": {
+          "cnn_vib": 0.6961095370879398,
+          "fusion_masked": 0.6026332966384579
+        },
+        "cur_only": {
+          "cnn_cur": 0.6197178241059699,
+          "fusion_masked": 0.4462219334696907
+        }
+      },
+      "thresholds": {
+        "both": [
+          {
+            "threshold": 0.0,
+            "coverage": 1.0,
+            "cost": 0.48367346938775513,
+            "feasible": true
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 0.9547619047619048,
+            "cost": 0.46437074829931974,
+            "feasible": true
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.7448979591836735,
+            "cost": 0.42431972789115646,
+            "feasible": true
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.552891156462585,
+            "cost": 0.36075680272108845,
+            "feasible": false
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.3018707482993197,
+            "cost": 0.2889880952380952,
+            "feasible": false
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.13214285714285715,
+            "cost": 0.2588010204081633,
+            "feasible": false
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.011224489795918367,
+            "cost": 0.2516156462585034,
+            "feasible": false
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.00017006802721088434,
+            "cost": 0.24995748299319728,
+            "feasible": false
+          }
+        ],
+        "vib_only": [
+          {
+            "threshold": 0.0,
+            "coverage": 1.0,
+            "cost": 0.4011904761904762,
+            "feasible": true
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 0.9139455782312925,
+            "cost": 0.3298469387755102,
+            "feasible": true
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.6357142857142857,
+            "cost": 0.35246598639455784,
+            "feasible": false
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.3976190476190476,
+            "cost": 0.39260204081632655,
+            "feasible": false
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.3032312925170068,
+            "cost": 0.33898809523809526,
+            "feasible": false
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.18775510204081633,
+            "cost": 0.254421768707483,
+            "feasible": false
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.01020408163265306,
+            "cost": 0.24965986394557824,
+            "feasible": false
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.0,
+            "cost": 0.25,
+            "feasible": false
+          }
+        ],
+        "cur_only": [
+          {
+            "threshold": 0.0,
+            "coverage": 1.0,
+            "cost": 0.3306122448979592,
+            "feasible": true
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 0.9712585034013606,
+            "cost": 0.32674319727891155,
+            "feasible": true
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.7802721088435374,
+            "cost": 0.27125850340136054,
+            "feasible": true
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.3862244897959184,
+            "cost": 0.157015306122449,
+            "feasible": false
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.2425170068027211,
+            "cost": 0.18937074829931974,
+            "feasible": false
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.16037414965986393,
+            "cost": 0.209906462585034,
+            "feasible": false
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.10799319727891156,
+            "cost": 0.2230017006802721,
+            "feasible": false
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.009693877551020408,
+            "cost": 0.2475765306122449,
+            "feasible": false
+          }
+        ]
+      },
+      "conflict_rule_val_cost": {
+        "False": 0.42431972789115646,
+        "True": 0.42431972789115646
+      }
+    },
+    "version": "policy-v1"
+  },
+  "class_names": [
+    "healthy",
+    "outer_ring",
+    "inner_ring"
+  ],
+  "config": {
+    "name": "full",
+    "seed": 0,
+    "dataset": {
+      "kind": "paderborn",
+      "raw_root": "data/raw/paderborn/extracted",
+      "bearings": null,
+      "conditions": null,
+      "max_recordings_per_condition": null,
+      "task": "3class",
+      "synthetic": {
+        "n_bearings_per_class": 3,
+        "n_recordings": 4,
+        "duration_s": 1.0,
+        "fs": 64000
+      }
+    },
+    "preprocessing": {
+      "target_fs": 16000,
+      "window_s": 0.256,
+      "overlap": 0.0,
+      "max_train_windows_per_recording": 8,
+      "cache_root": "data/cache"
+    },
+    "splits": {
+      "n_outer_folds": 6,
+      "val_bearings_per_class": {
+        "healthy": 1,
+        "outer_ring": 2,
+        "inner_ring": 2
+      },
+      "heldout_condition": "N09_M07_F10"
+    },
+    "features": {
+      "band_edges_hz": [
+        0,
+        250,
+        500,
+        1000,
+        2000,
+        4000,
+        8000
+      ]
+    },
+    "feature_model": {
+      "n_estimators": 300,
+      "grid": [
+        {
+          "max_depth": null,
+          "max_features": "sqrt"
+        },
+        {
+          "max_depth": 12,
+          "max_features": "sqrt"
+        },
+        {
+          "max_depth": null,
+          "max_features": 0.3
+        },
+        {
+          "max_depth": 12,
+          "max_features": 0.3
+        }
+      ]
+    },
+    "neural": {
+      "embed_dim": 64,
+      "dropout": 0.3,
+      "batch_size": 128,
+      "max_epochs": 25,
+      "patience": 5,
+      "lr_grid": [
+        0.001
+      ],
+      "weight_decay": 0.0001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "threads": 6,
+      "mask_probs": {
+        "both": 0.5,
+        "vib_missing": 0.25,
+        "cur_missing": 0.25
+      },
+      "noise_augmentation": false
+    },
+    "policy": {
+      "threshold_grid": [
+        0.0,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "min_coverage": 0.7,
+      "cost_error": 1.0,
+      "cost_missed_fault_extra": 1.0,
+      "cost_inspection": 0.25,
+      "conflict_conf": 0.9,
+      "quality": {
+        "flat_std_rel": 0.001,
+        "max_const_run_frac": 0.05,
+        "clip_frac": 0.01,
+        "rms_margin": 2.0,
+        "rms_quantiles": [
+          0.001,
+          0.999
+        ]
+      }
+    },
+    "disturbances": {
+      "seed": 12345,
+      "snr_db": [
+        20,
+        10,
+        5,
+        0,
+        -5
+      ],
+      "dropout_frac": 0.25,
+      "clip_levels": [
+        0.5,
+        0.2
+      ],
+      "protocol_b_scenarios": [
+        "clean",
+        "vib_missing",
+        "cur_missing"
+      ]
+    },
+    "protocols": [
+      "A",
+      "B"
+    ],
+    "output_root": "artifacts/runs",
+    "benchmark": {
+      "warmup": 50,
+      "iters": 500,
+      "threads": 1
+    }
+  },
+  "version": {
+    "policy": "policy-v1",
+    "run": "full",
+    "protocol": "A",
+    "fold": 0,
+    "seed": 0,
+    "config_fingerprint": "0b9696ba18db6144",
+    "split_fingerprint": "217276c1e8ba867a",
+    "model_source_config_fingerprints": {
+      "cnn_cur": "0b9696ba18db6144",
+      "cnn_vib": "0b9696ba18db6144",
+      "fusion_masked": "0b9696ba18db6144"
+    }
+  },
+  "models": {
+    "cnn_cur": {
+      "source_checkpoint_sha256": "0c194159dd10ff7898850c2388449a557bfb6fc510d316f9edab282bf8d9ae66",
+      "onnx_sha256": "26307d7a331f3ad7b641a73a30828e7e7dfece6d5e0e8a83126f4311aa6796d7"
+    },
+    "cnn_vib": {
+      "source_checkpoint_sha256": "884a77212f4406eb152ad296ef67b7077a588c24b6fd8184dc682f80716ce151",
+      "onnx_sha256": "50c3128edc3657daf6397f51847aa8e93270f7e2279fdb4e22ba0cf3a6434945"
+    },
+    "fusion_masked": {
+      "source_checkpoint_sha256": "188ec426f6ea7b7f72e964b5d9d03b716052263320561227b7b4c6f710cc9646",
+      "onnx_sha256": "099d08c83fe7ecd492be70eb8b01f0ba79a8f396b802e9a011fe8a5947fa7315"
+    }
+  }
+}
