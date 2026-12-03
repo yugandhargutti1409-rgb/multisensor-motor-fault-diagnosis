@@ -111,6 +111,9 @@ def __init__(self):
     (assets / "samples.json").write_text(json.dumps(samples), encoding="utf-8")
     public = DEST / "public"
     public.mkdir(exist_ok=True)
+    (public / "catalog.json").write_text(json.dumps({
+        "samples": [{k: v for k, v in s.items() if k != "signals"} for s in samples],
+        "version": bundle.version, "default": "N15_M07_F10_KA09_1"}), encoding="utf-8")
     for file in ("index.html", "app.css", "app.js"):
         s = (source / "web/static" / file).read_text(encoding="utf-8")
         s = s.replace("Running on your computer", "Hosted research demo").replace("Data stays local.", "Uploads are processed online.")
@@ -119,7 +122,13 @@ def __init__(self):
         s = s.replace("Your existing checkpoints are used directly.", "Live inference with exported trained models.")
         s = s.replace("Data stays local.", "Uploaded files are discarded after assessment.")
         if file == "index.html":
+            s = s.replace('<script src="/app.js" defer>', '<script src="/resilience.js" defer></script><script src="/app.js" defer>')
             s = s.replace("</footer>", '<p><a href="https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter">Paderborn data</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · Signals were downsampled and windowed for this research demo.</p></footer>')
+        if file == "app.js":
+            s = s.replace("await fetch('/api/diagnose'", "await motorRequest('/api/diagnose'")
+            s = s.replace("await fetch('/api/samples')", "await motorRequest('/catalog.json')")
+            s = s.replace("catch(e){$('error').textContent=e.message;", "catch(e){if(result){$('result-tag').textContent='ASSESSMENT FAILED';$('result-explanation').textContent='The latest request failed. The results below are from the previous successful assessment.';}$('error').textContent=e.message;")
+            s = s.replace("$('connection').textContent='Connection unavailable';", "$('connection').textContent='Connection unavailable · reload to retry';")
         (public / file).write_text(s, encoding="utf-8")
     # Verify in another process to avoid accidentally importing the editable research package.
     print(f"Prepared {DEST}; {len(samples)} example recordings, {len(provenance)} ONNX models", flush=True)
