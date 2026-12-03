@@ -1,0 +1,9 @@
+quantity,rows_compared,rows_changed,max_abs_change
+macro_f1,384,0,0.0
+accepted_macro_f1,384,0,0.0
+coverage,384,0,0.0
+healthy_false_alarm_rate,384,0,0.0
+fault_recall,384,0,0.0
+bearing_balanced_recall,384,0,0.0
+"variability: original 'fold SD' vs fold-seed unit SD (same quantity, renamed)",384,0,0.0
+variability: original 'fold SD' vs genuine between-fold SD,384,354,0.08134715381347038

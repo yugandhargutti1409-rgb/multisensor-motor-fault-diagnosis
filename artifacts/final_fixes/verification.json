@@ -1,0 +1,34 @@
+{
+  "full_test_suite": {
+    "command": ".venv/Scripts/python -m pytest",
+    "passed": 85,
+    "elapsed_s": 142.1
+  },
+  "post_compatibility_patch_cache_tests": {
+    "passed": 5,
+    "elapsed_s": 6.04
+  },
+  "original_study_audit": {
+    "checks": 7955,
+    "failures": 0
+  },
+  "legacy_cache_recordings_verified": {
+    "full": 2103,
+    "dev": 229,
+    "smoke": 108
+  },
+  "real_data_training_performed": false,
+  "expanded_artifact_audit": {
+    "checks": 1133,
+    "failures": 0,
+    "neural_checkpoints_loaded": 216,
+    "RF_bundles_loaded": 18
+  },
+  "benchmark_integration": {
+    "file": "artifacts/final_fixes/benchmark_observed.json",
+    "idle_measurement": false,
+    "both_sensor_route": "fusion_masked",
+    "fallback_route": "cnn_vib",
+    "load_samples": 26
+  }
+}

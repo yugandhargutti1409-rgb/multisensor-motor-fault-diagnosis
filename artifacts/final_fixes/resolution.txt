@@ -1,0 +1,24 @@
+All six findings from artifacts/final_review/review.txt are resolved.
+
+1. Active bundle fingerprint now comes from its own config snapshot. Reused model-source
+   config fingerprints are reported separately; checkpoints are unchanged.
+2. New manifests contain SHA-256 source hashes and a v2 fingerprint including exclusion
+   metadata. Cache provenance validates source bytes, cached bytes and preprocessing code.
+   Historical full/dev/smoke caches were verified sample-for-sample against all 2,440 retained
+   recordings before adding sidecars. No existing array or manifest was rewritten.
+3. Unsupported pre-registration wording removed from the corrected research report.
+4. Fractional, negative, nonfinite, string and boolean request counts are rejected.
+5. Exact minimum raw input is now 17,661 samples at 64 kHz. Boundary tests cover three rates.
+6. Benchmark process discovery refreshes during measurement without re-priming existing counters.
+
+Validation: 85 tests passed; cache compatibility tests passed again after the final legacy-format
+adjustment. Original-study audit: 7,955 checks, zero failures. Expanded audit: 1,133 checks, zero
+failures, 216 checkpoints and 18 RF bundles loaded. Saved study scores/checkpoint bytes preserved.
+Real-bundle benchmark integration exercised both sensor/fallback routes and recorded load samples.
+
+Historical benchmark results are preserved. The new benchmark_observed.json ran alongside audit
+work and is not an idle-machine measurement. Clean corrected-path latency remains pending.
+No real-data model training was run and no background watcher remains from this work.
+
+Evidence: artifacts/final_fixes/verification.json, version_check.json,
+original_study/evidence.json, expanded/expanded_evidence.json, benchmark_observed.json.

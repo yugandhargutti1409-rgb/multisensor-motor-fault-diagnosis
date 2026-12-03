@@ -1,0 +1,16 @@
+# Small REAL-DATA development configuration (Paderborn subset): verifies the real ingestion
+# and the full pipeline quickly. Too few bearings for any scientific conclusion.
+name: dev
+seed: 0
+dataset:
+  kind: paderborn
+  raw_root: data/raw/paderborn/extracted
+  bearings: [K001, K002, K003, K004, KA01, KA03, KA04, KA05, KI01, KI03, KI05, KI07]
+  max_recordings_per_condition: 5
+preprocessing: {target_fs: 16000, window_s: 0.256, overlap: 0.0, max_train_windows_per_recording: 6}
+splits:
+  n_outer_folds: 2
+  val_bearings_per_class: {healthy: 1, outer_ring: 1, inner_ring: 1}
+neural: {max_epochs: 8, patience: 3, seeds: [0], threads: 8}
+disturbances: {snr_db: [10, 0]}
+benchmark: {warmup: 20, iters: 200, threads: 1}

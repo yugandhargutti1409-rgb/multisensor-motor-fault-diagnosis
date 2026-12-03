@@ -1,0 +1,4 @@
+protocol,scenario,full_system_cost,random_abstention_expected_cost
+A,clean,0.4353780313837376,0.44931688294632655
+A,cur_missing,0.4248058329370741,0.4465891910308046
+A,vib_missing,0.5834601363132034,0.5976231927219297

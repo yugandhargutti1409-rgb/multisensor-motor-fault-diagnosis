@@ -1,0 +1,17 @@
+# Full research configuration: 27 single-location Paderborn bearings in the 3-class task
+# (6 healthy, 12 outer-ring, 9 inner-ring; 5 combined-damage bearings excluded: KB23, KB24, KB27,
+# KI04, KI14 - verified from the fact sheets, see docs/data_audit.md), 6 bearing-grouped outer folds,
+# protocols A and B. (Comments only were corrected after the run; the config fingerprint is unchanged.)
+name: full
+seed: 0
+dataset:
+  kind: paderborn
+  raw_root: data/raw/paderborn/extracted
+  task: 3class
+preprocessing: {target_fs: 16000, window_s: 0.256, overlap: 0.0, max_train_windows_per_recording: 8}
+splits:
+  n_outer_folds: 6
+  val_bearings_per_class: {healthy: 1, outer_ring: 2, inner_ring: 2}
+  heldout_condition: N09_M07_F10
+neural: {max_epochs: 25, patience: 5, seeds: [0, 1, 2], threads: 6, lr_grid: [0.001]}
+benchmark: {warmup: 50, iters: 500, threads: 1}

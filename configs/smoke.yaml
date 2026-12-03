@@ -1,0 +1,25 @@
+# Deterministic SYNTHETIC smoke configuration. Exercises every stage end to end.
+# Results on this fixture are NOT evidence about motor-fault diagnosis.
+name: smoke
+seed: 0
+dataset:
+  kind: synthetic
+  raw_root: data/raw/synthetic_fixture
+  synthetic: {n_bearings_per_class: 3, n_recordings: 3, duration_s: 1.0, fs: 64000}
+preprocessing:
+  target_fs: 16000
+  window_s: 0.128
+  overlap: 0.0
+  max_train_windows_per_recording: 4
+  cache_root: data/cache
+splits:
+  n_outer_folds: 3
+  val_bearings_per_class: {healthy: 1, outer_ring: 1, inner_ring: 1}
+  heldout_condition: N09_M07_F10
+feature_model:
+  n_estimators: 50
+  grid: [{max_depth: null, max_features: sqrt}, {max_depth: 6, max_features: sqrt}]
+neural: {max_epochs: 3, patience: 2, seeds: [0], threads: 4, batch_size: 64}
+disturbances: {snr_db: [10, 0]}
+benchmark: {warmup: 5, iters: 30, threads: 1}
+output_root: artifacts/smoke

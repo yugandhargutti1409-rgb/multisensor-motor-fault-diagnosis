@@ -1,0 +1,120 @@
+protocol,comparison,model_a,model_b,scenario,n_bearings,mean_bearing_acc_diff,median_bearing_acc_diff,bearings_a_better,bearings_b_better,wilcoxon_p_exploratory,n_fold_seed_units,mean_unit_macro_f1_diff,units_a_better
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,clean,27,0.03806112309159661,0.005625879043600568,13,10,0.25210392475128174,18,0.027163094692124155,12
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,vib_missing,27,0.04483417117938843,0.0,13,11,0.3525196313858032,18,0.01655129530811588,12
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,cur_missing,27,0.0570764097736059,0.07999999999999996,15,6,0.02550506591796875,18,0.04304904083040665,9
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,noise_vib_snr10,27,0.027979421831485694,0.0011251758087200692,13,9,0.39571136236190796,18,0.013241994596692782,12
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,noise_vib_snr0,27,-0.04412380719110817,0.0,11,10,0.6230943202972412,18,-0.0655550303893248,5
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,noise_cur_snr10,27,0.030546235274256275,0.0,11,10,0.37475037574768066,18,0.021677473203329092,12
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,noise_cur_snr0,27,0.058431378200460175,0.012376933895921205,14,9,0.1414058655500412,18,0.06099742835920859,12
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,noise_both_snr0,27,0.01991092555815725,0.0,9,13,0.8531995415687561,18,0.02840343326614238,11
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,flatline_vib,27,0.026309511770203416,0.031944444444444386,15,8,0.2686719596385956,18,0.020544518893795112,10
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,flatline_cur,27,0.004283651371190302,0.015099715099715083,14,11,0.8039880394935608,18,-0.006436399625531469,10
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,dropout_vib,27,0.0647753014898764,0.007313642756680783,13,8,0.18172985315322876,18,0.06018239298558253,12
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,dropout_cur,27,0.023354622920310462,0.0,11,10,0.457846462726593,18,0.014200116951479972,8
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,clip_vib_0.5,27,0.049268626170485184,0.012376933895921205,14,9,0.18750131130218506,18,0.04048650255181819,13
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,clip_cur_0.5,27,0.056447793041896184,0.03463203463203468,15,9,0.10731470584869385,18,0.0298703374714806,11
+A,quality gate on masked fusion,masked_qgate,fusion_masked,clean,27,2.057613168724396e-05,0.0,0,0,,18,1.889343807375142e-05,1
+A,quality gate on masked fusion,masked_qgate,fusion_masked,vib_missing,27,0.0,0.0,0,0,,18,1.9825251612623805e-06,1
+A,quality gate on masked fusion,masked_qgate,fusion_masked,cur_missing,27,0.0,0.0,0,0,,18,0.0,0
+A,quality gate on masked fusion,masked_qgate,fusion_masked,noise_vib_snr10,27,2.0576131687242932e-05,0.0,0,0,,18,1.920477994218597e-05,1
+A,quality gate on masked fusion,masked_qgate,fusion_masked,noise_vib_snr0,27,4.1152263374484834e-05,0.0,0,0,,18,5.027869315122397e-05,3
+A,quality gate on masked fusion,masked_qgate,fusion_masked,noise_cur_snr10,27,4.1152263374485864e-05,0.0,0,0,,18,4.514466366664638e-05,2
+A,quality gate on masked fusion,masked_qgate,fusion_masked,noise_cur_snr0,27,6.172839506172879e-05,0.0,0,0,,18,8.39210929803525e-05,3
+A,quality gate on masked fusion,masked_qgate,fusion_masked,noise_both_snr0,27,4.115226337448561e-05,0.0,0,0,,18,6.320031228112394e-05,3
+A,quality gate on masked fusion,masked_qgate,fusion_masked,flatline_vib,27,0.12719211176723644,0.22251082251082252,16,11,0.09056484699249268,18,0.05393163298453126,13
+A,quality gate on masked fusion,masked_qgate,fusion_masked,flatline_cur,27,0.19688915740902924,0.2763888888888889,20,7,0.008215054869651794,18,0.21740279460319376,17
+A,quality gate on masked fusion,masked_qgate,fusion_masked,dropout_vib,27,-0.12402893454737506,-0.008333333333333333,11,13,0.25782257318496704,18,-0.20006638852619313,0
+A,quality gate on masked fusion,masked_qgate,fusion_masked,dropout_cur,27,0.020616403287941516,0.0,9,10,0.7682963609695435,18,0.020511424121370553,11
+A,quality gate on masked fusion,masked_qgate,fusion_masked,clip_vib_0.5,27,-0.12006203849761911,-0.07994227994227993,11,15,0.12266942858695984,18,-0.17563658964980425,0
+A,quality gate on masked fusion,masked_qgate,fusion_masked,clip_cur_0.5,27,0.017953835920763384,0.0,10,9,0.6010458469390869,18,0.01940331609546496,11
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,clean,27,-0.028238340342875586,0.0,9,8,0.5412178039550781,18,-0.017097509288666258,3
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,vib_missing,27,0.024055502796880394,0.0,13,12,0.8739878535270691,18,0.08201312090143263,7
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,cur_missing,27,-0.03667558355008211,0.0,11,12,0.22261524200439453,18,-0.02886869419310418,5
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,noise_vib_snr10,27,-0.021647693006071382,0.0,5,9,0.4523754119873047,18,-0.007288073672512546,3
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,noise_vib_snr0,27,0.03393036439961964,0.0,9,7,0.47490501403808594,18,0.04808433218428702,7
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,noise_cur_snr10,27,-0.03035241240147845,0.0,7,9,0.168792724609375,18,-0.022665972092156903,3
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,noise_cur_snr0,27,-0.048047539664793956,0.0,5,9,0.14468765258789062,18,-0.05208304126116936,2
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,noise_both_snr0,27,-0.015457361029581,0.0,11,7,0.956329345703125,18,-0.021135740040853924,5
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,flatline_vib,27,0.15124761456411684,0.1444444444444445,17,10,0.05208057165145874,18,0.13594277136080263,14
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,flatline_cur,27,0.1602135738589471,0.1875901875901876,19,8,0.040983185172080994,18,0.18853410041008958,17
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,dropout_vib,27,-0.09997343175049467,-0.008333333333333333,12,13,0.3361395001411438,18,-0.11805525014992178,3
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,dropout_cur,27,-0.016059180262140597,-0.0002849002849002849,9,13,0.5838061571121216,18,-0.008357270071733628,9
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,clip_vib_0.5,27,-0.09005527123444723,-0.07288888888888889,9,16,0.2021402269601822,18,-0.10203375851853197,3
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,clip_cur_0.5,27,-0.018721747629318726,-0.009401709401709368,7,13,0.31455397605895996,18,-0.00946537809763922,10
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,clean,27,-0.03806112309159661,-0.005625879043600568,10,13,0.25210392475128174,18,-0.02716799388945163,6
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,vib_missing,27,0.02821949186124451,0.021652421652421653,14,10,0.8739878535270691,18,0.0843212353125705,9
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,cur_missing,27,-0.032188593506692,0.0,11,12,0.3665854334831238,18,-0.022933776998362104,8
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,noise_vib_snr10,27,-0.027979421831485694,-0.0011251758087200692,9,13,0.39571136236190796,18,-0.013245650484823521,6
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,noise_vib_snr0,27,0.044082654927733694,0.0,10,11,0.6431422233581543,18,0.06550163398261262,13
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,noise_cur_snr10,27,-0.03056681140594352,0.0,10,11,0.37475037574768066,18,-0.021708552168954134,6
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,noise_cur_snr0,27,-0.05847253046383465,-0.012376933895921205,9,14,0.1414058655500412,18,-0.06105240985116319,5
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,noise_both_snr0,27,-0.019952077821531723,0.0,13,9,0.8531995415687561,18,-0.02845048977601759,7
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,flatline_vib,27,0.02821949186124451,0.021652421652421653,14,10,0.8739878535270691,18,0.0843212353125705,9
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,flatline_cur,27,-0.032188593506692,0.0,11,12,0.3665854334831238,18,-0.022933776998362104,8
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,dropout_vib,27,0.02821949186124451,0.021652421652421653,14,10,0.8739878535270691,18,0.0843212353125705,9
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,dropout_cur,27,-0.032188593506692,0.0,11,12,0.3665854334831238,18,-0.022933776998362104,8
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,clip_vib_0.5,27,0.030890464005024928,0.0005555555555555556,11,12,1.0,18,0.07462155066526922,9
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,clip_cur_0.5,27,-0.032188593506692,0.0,11,12,0.3665854334831238,18,-0.022933776998362104,8
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,clean,27,-0.10800385563793909,-0.06666666666666668,0,18,4.76837158203125e-07,18,-0.08179102867482896,0
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,vib_missing,27,-0.05604383546279038,-0.028691983122362874,0,16,7.62939453125e-06,18,-0.030647120422252705,1
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,cur_missing,27,-0.0832907171814836,-0.0524216524216522,0,19,4.76837158203125e-07,18,-0.05220446137215372,0
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,noise_vib_snr10,27,-0.1080291523073002,-0.08048048048048051,0,17,4.76837158203125e-07,18,-0.07716707872192205,1
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,noise_vib_snr0,27,-0.09430673165929908,-0.035897435897435936,0,16,9.5367431640625e-07,18,-0.06609228463815159,1
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,noise_cur_snr10,27,-0.08671095700126964,-0.06722222222222218,0,16,4.76837158203125e-07,18,-0.05871198802308916,0
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,noise_cur_snr0,27,-0.037679941523911485,-0.0227994227994228,0,15,9.5367431640625e-07,18,-0.020890444117344396,3
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,noise_both_snr0,27,-0.04234578607434974,-0.010370370370370363,0,14,2.384185791015625e-07,18,-0.03290034050676083,4
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,flatline_vib,27,-0.05604383546279038,-0.028691983122362874,0,16,7.62939453125e-06,18,-0.030647120422252705,1
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,flatline_cur,27,-0.0832907171814836,-0.0524216524216522,0,19,4.76837158203125e-07,18,-0.05220446137215372,0
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,dropout_vib,27,-0.05604383546279038,-0.028691983122362874,0,16,7.62939453125e-06,18,-0.030647120422252705,1
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,dropout_cur,27,-0.0832907171814836,-0.0524216524216522,0,19,4.76837158203125e-07,18,-0.05220446137215372,0
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,clip_vib_0.5,27,-0.07055761514732042,-0.04275668073136418,0,20,1.1920928955078125e-07,18,-0.041187324487496985,1
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,clip_cur_0.5,27,-0.0832907171814836,-0.0524216524216522,0,19,4.76837158203125e-07,18,-0.05220446137215372,0
+A,masked fusion vs RF combined features,fusion_masked,rf_both,clean,27,-0.06076004702571812,-0.07264957264957272,8,16,0.19873619079589844,18,-0.04469897106992308,6
+A,masked fusion vs RF combined features,fusion_masked,rf_both,vib_missing,27,0.002389742271710028,0.0,13,12,0.9006587266921997,18,0.013294541272491418,10
+A,masked fusion vs RF combined features,fusion_masked,rf_both,cur_missing,27,0.18660801165861557,0.03037974683544309,14,10,0.08937323093414307,18,0.22922136041241645,15
+A,masked fusion vs RF combined features,fusion_masked,rf_both,noise_vib_snr10,27,-0.07493310438788622,-0.09305555555555556,7,16,0.14271590113639832,18,-0.05670587546813788,6
+A,masked fusion vs RF combined features,fusion_masked,rf_both,noise_vib_snr0,27,0.004384798503215998,0.004166666666666763,13,13,0.7495975196361542,18,-0.012734668565305887,10
+A,masked fusion vs RF combined features,fusion_masked,rf_both,noise_cur_snr10,27,0.09241960490303727,0.0034428794992175274,13,9,0.28966712951660156,18,0.09182693318909896,9
+A,masked fusion vs RF combined features,fusion_masked,rf_both,noise_cur_snr0,27,0.021029409453490508,0.020253164556962022,14,10,0.5303222090005875,18,0.0015161880210363132,9
+A,masked fusion vs RF combined features,fusion_masked,rf_both,noise_both_snr0,27,0.018924870325652505,0.006751054852320675,13,11,0.7643943428993225,18,0.019762854132046846,12
+A,masked fusion vs RF combined features,fusion_masked,rf_both,flatline_vib,27,-0.11784222331737484,-0.033333333333333326,12,14,0.23857179284095764,18,-0.06085425214876097,5
+A,masked fusion vs RF combined features,fusion_masked,rf_both,flatline_cur,27,-0.008528106821350193,0.05888888888888888,14,13,0.9153143465518951,18,-0.014693109873282286,9
+A,masked fusion vs RF combined features,fusion_masked,rf_both,dropout_vib,27,-0.08483777454007403,-0.049226441631504914,8,17,0.10482031106948853,18,-0.05891141629041588,6
+A,masked fusion vs RF combined features,fusion_masked,rf_both,dropout_cur,27,0.11081703127896399,-0.03232323232323231,11,14,0.6276643574237823,18,0.12025917509309426,10
+A,masked fusion vs RF combined features,fusion_masked,rf_both,clip_vib_0.5,27,-0.023921648042211727,0.0,13,13,0.7078457474708557,18,-0.007538086086249933,8
+A,masked fusion vs RF combined features,fusion_masked,rf_both,clip_cur_0.5,27,0.047146406496758046,-0.027485380116959113,10,14,0.9797367077252752,18,0.05306341861921166,12
+A,full system vs RF combined features,sys_full,rf_both,clean,27,-0.1970022430065328,-0.21805555555555556,6,18,0.005612879991531372,18,-0.14358750903341827,3
+A,full system vs RF combined features,sys_full,rf_both,vib_missing,27,-0.02959859039419997,-0.005344585091420551,12,13,0.7495975196361542,18,0.06466054175167134,14
+A,full system vs RF combined features,sys_full,rf_both,cur_missing,27,0.06664171092704985,0.006751054852320679,12,10,0.5838061571121216,18,0.14814820484715854,14
+A,full system vs RF combined features,sys_full,rf_both,noise_vib_snr10,27,-0.20460994970125782,-0.2213888888888889,5,18,0.0039003193378448486,18,-0.14116102786257245,2
+A,full system vs RF combined features,sys_full,rf_both,noise_vib_snr0,27,-0.055991568756463446,-0.04833333333333334,10,16,0.219833105802536,18,-0.030742621019170455,8
+A,full system vs RF combined features,sys_full,rf_both,noise_cur_snr10,27,-0.0246437644997108,0.0,10,13,0.6338268518447876,18,0.010448973073852877,9
+A,full system vs RF combined features,sys_full,rf_both,noise_cur_snr0,27,-0.06469807173521493,0.0,11,13,0.4223414659500122,18,-0.07145729735747745,9
+A,full system vs RF combined features,sys_full,rf_both,noise_both_snr0,27,-0.03887827677827823,0.0,10,13,0.5153007805347443,18,-0.03427322641556791,9
+A,full system vs RF combined features,sys_full,rf_both,flatline_vib,27,-0.022638444216048367,0.015007215007214914,14,13,0.5460176914930344,18,0.04444139878978894,10
+A,full system vs RF combined features,sys_full,rf_both,flatline_cur,27,0.06839474985611332,-0.0008438818565400519,12,13,0.7265399694442749,18,0.12163652916465356,14
+A,full system vs RF combined features,sys_full,rf_both,dropout_vib,27,-0.24085504175335906,-0.18166666666666667,8,18,0.013010844588279724,18,-0.20761378686259035,5
+A,full system vs RF combined features,sys_full,rf_both,dropout_cur,27,0.01146713383533978,0.0,11,13,0.9601797163486481,18,0.05969744364920691,9
+A,full system vs RF combined features,sys_full,rf_both,clip_vib_0.5,27,-0.18453453442397935,-0.1838383838383838,9,17,0.028018027544021606,18,-0.1507591690922789,5
+A,full system vs RF combined features,sys_full,rf_both,clip_cur_0.5,27,-0.0548660583140443,-0.053445850914205395,9,16,0.2269585132598877,18,-0.008606420850581283,8
+B,masked vs standard fusion (raw),fusion_masked,fusion_std,clean,27,0.03830240897167472,0.0,9,6,0.42643498438261274,18,0.05314057323497588,11
+B,masked vs standard fusion (raw),fusion_masked,fusion_std,vib_missing,27,0.01725146198830411,0.0,9,8,0.7766013420196393,18,-0.006253185382278455,8
+B,masked vs standard fusion (raw),fusion_masked,fusion_std,cur_missing,27,-0.0486260919789185,0.0,3,8,0.1513671875,18,-0.04294420176780672,5
+B,quality gate on masked fusion,masked_qgate,fusion_masked,clean,27,-0.02683127572016461,0.0,0,1,,18,-0.015692672744938227,3
+B,quality gate on masked fusion,masked_qgate,fusion_masked,vib_missing,27,0.0,0.0,0,0,,18,7.101203511970491e-06,1
+B,quality gate on masked fusion,masked_qgate,fusion_masked,cur_missing,27,-0.02691358024691358,0.0,0,1,,18,-0.0156922470752258,0
+B,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,clean,27,-0.0422027290448343,0.0,3,6,0.2783203125,18,-0.049186900770637317,3
+B,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,vib_missing,27,-0.02610353043101581,0.0,5,7,0.80517578125,18,-0.027070449432651404,4
+B,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,cur_missing,27,-0.027791013885880674,0.0,9,5,0.781951904296875,18,-0.021922945631633346,4
+B,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,clean,27,-0.029413520082785843,0.0,7,9,0.6050346139860543,18,-0.04785108317888308,4
+B,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,vib_missing,27,-0.0375438596491228,0.0,5,8,0.40380859375,18,-0.045704147187657654,6
+B,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,cur_missing,27,0.006326378360166544,0.0,10,5,0.596588134765625,18,0.00801335613873683,8
+B,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,clean,27,-0.06231102447476717,0.0,0,7,0.0009765625,18,-0.03546909133323941,8
+B,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,vib_missing,27,-0.052949245541838136,0.0,0,4,,18,-0.041285379102116396,0
+B,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,cur_missing,27,-0.09282699203426947,-0.0011111111111110628,0,11,0.0001220703125,18,-0.05770172344459009,4
+B,masked fusion vs RF combined features,fusion_masked,rf_both,clean,27,-0.1206929208763861,-0.03508771929824561,9,14,0.24718988184430302,18,-0.15058895721067406,4
+B,masked fusion vs RF combined features,fusion_masked,rf_both,vib_missing,27,0.029156060084852668,0.0,13,9,0.8577435559522253,18,0.005076287748817536,11
+B,masked fusion vs RF combined features,fusion_masked,rf_both,cur_missing,27,-0.0037888961085842223,0.0,9,11,0.8694877624511719,18,-0.03995832088326265,8
+B,full system vs RF combined features,sys_full,rf_both,clean,27,-0.22520667439598754,-0.07333333333333333,8,14,0.06793692377546662,18,-0.2352449493145508,3
+B,full system vs RF combined features,sys_full,rf_both,vib_missing,27,-0.04989671588800131,0.0,12,10,0.6691288062057086,18,-0.06327954078595027,8
+B,full system vs RF combined features,sys_full,rf_both,cur_missing,27,-0.12440690202873438,-0.0077777777777777776,6,13,0.08879852294921875,18,-0.11958298995948609,4

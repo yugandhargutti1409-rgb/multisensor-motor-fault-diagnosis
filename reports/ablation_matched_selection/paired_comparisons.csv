@@ -1,0 +1,22 @@
+protocol,comparison,model_a,model_b,scenario,n_bearings,mean_bearing_acc_diff,median_bearing_acc_diff,bearings_a_better,bearings_b_better,wilcoxon_p_exploratory,n_fold_seed_units,mean_unit_macro_f1_diff,units_a_better
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,clean,27,0.03330221432927263,0.003938115330520353,13,9,0.325391948223114,18,0.029379111413178813,11
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,vib_missing,27,0.03273869216976578,0.0008333333333333526,13,11,0.5316631495952606,18,0.00740939966883573,12
+A,masked vs standard fusion (raw),fusion_masked,fusion_std,cur_missing,27,0.049120584387863875,0.04888888888888898,14,7,0.03933870792388916,18,0.0433672972608298,10
+A,quality gate on masked fusion,masked_qgate,fusion_masked,clean,27,2.057613168724396e-05,0.0,0,0,,18,1.889343807375142e-05,1
+A,quality gate on masked fusion,masked_qgate,fusion_masked,vib_missing,27,0.0,0.0,0,0,,18,1.9825251612623805e-06,1
+A,quality gate on masked fusion,masked_qgate,fusion_masked,cur_missing,27,0.0,0.0,0,0,,18,0.0,0
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,clean,27,-0.012707209305785559,0.0,10,7,0.7018814086914062,18,-0.005679863808434003,3
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,vib_missing,27,0.024055502796880394,0.0,13,12,0.8739878535270691,18,0.08201312090143263,7
+A,validated routing vs masked fusion alone,sys_no_abstain,fusion_masked,cur_missing,27,-0.03667558355008211,0.0,11,12,0.22261524200439453,18,-0.02886869419310418,5
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,clean,27,-0.033302214329272634,-0.003938115330520353,9,13,0.325391948223114,18,-0.029388362918453075,7
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,vib_missing,27,0.02821949186124451,0.021652421652421653,14,10,0.8739878535270691,18,0.0843212353125705,9
+A,std fusion + unimodal-expert fallbacks vs masked fusion for every state (both gated),experts_qgate,masked_qgate,cur_missing,27,-0.032188593506692,0.0,11,12,0.3665854334831238,18,-0.022933776998362104,8
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,clean,27,-0.11096759304026065,-0.08128654970760232,0,18,4.76837158203125e-07,18,-0.0740099442006666,0
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,vib_missing,27,-0.05604383546279038,-0.028691983122362874,0,16,7.62939453125e-06,18,-0.030647120422252705,1
+A,abstention (system macro-F1; inspection = not correct),sys_full,sys_no_abstain,cur_missing,27,-0.0832907171814836,-0.0524216524216522,0,19,4.76837158203125e-07,18,-0.05220446137215372,0
+A,masked fusion vs RF combined features,fusion_masked,rf_both,clean,27,-0.06076004702571812,-0.07264957264957272,8,16,0.19873619079589844,18,-0.04469897106992308,6
+A,masked fusion vs RF combined features,fusion_masked,rf_both,vib_missing,27,0.002389742271710028,0.0,13,12,0.9006587266921997,18,0.013294541272491418,10
+A,masked fusion vs RF combined features,fusion_masked,rf_both,cur_missing,27,0.18660801165861557,0.03037974683544309,14,10,0.08937323093414307,18,0.22922136041241645,15
+A,full system vs RF combined features,sys_full,rf_both,clean,27,-0.18443484937176433,-0.2036568213783403,5,19,0.0039003193378448486,18,-0.12438877907902368,3
+A,full system vs RF combined features,sys_full,rf_both,vib_missing,27,-0.02959859039419997,-0.005344585091420551,12,13,0.7495975196361542,18,0.06466054175167134,14
+A,full system vs RF combined features,sys_full,rf_both,cur_missing,27,0.06664171092704985,0.006751054852320679,12,10,0.5838061571121216,18,0.14814820484715854,14

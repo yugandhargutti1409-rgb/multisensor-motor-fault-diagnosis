@@ -1,0 +1,4 @@
+protocol,scenario,vib_flagged,cur_flagged
+A,clean,0.0,5.6980056980053075e-05
+A,vib_missing,1.0,5.6980056980053075e-05
+A,cur_missing,0.0,1.0

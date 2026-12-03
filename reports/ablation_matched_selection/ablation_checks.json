@@ -1,0 +1,226 @@
+{
+  "fusion_masked_counts_identical_to_original_run": true,
+  "n_fold_seed_units": {
+    "orig": 18,
+    "abl": 18
+  },
+  "selection": {
+    "fusion_std_units_with_three_state_objective": 18,
+    "n_units": 18,
+    "fusion_masked_original_rule_states": [
+      "both",
+      "vib_only",
+      "cur_only"
+    ],
+    "fusion_masked_ablation_rule_states": [
+      "both",
+      "vib_only",
+      "cur_only"
+    ],
+    "fusion_std_ablation_rule_states": [
+      "both",
+      "vib_only",
+      "cur_only"
+    ],
+    "per_unit": [
+      {
+        "unit": "fold_0/seed_0",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.5427968150642785,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_0/seed_1",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.41218117501944374,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_0/seed_2",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.48253410509789424,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_1/seed_0",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.2704204850597535,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_1/seed_1",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.321739516668235,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_1/seed_2",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.3566194056592252,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_2/seed_0",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.33266673873864544,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_2/seed_1",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.46604773960439777,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_2/seed_2",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.4583101474094413,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_3/seed_0",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.6974476162730553,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_3/seed_1",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.7170600266880603,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_3/seed_2",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.7430007095482173,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_4/seed_0",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.4735505282026278,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_4/seed_1",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.5748542239600893,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_4/seed_2",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.509221898866527,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_5/seed_0",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.4416863114198207,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_5/seed_1",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.4169114094088777,
+        "fusion_masked_states_recorded": null
+      },
+      {
+        "unit": "fold_5/seed_2",
+        "fusion_std_rule": "all_states",
+        "fusion_std_states": [
+          "both",
+          "vib_only",
+          "cur_only"
+        ],
+        "fusion_std_best_val_score": 0.3987779369505167,
+        "fusion_masked_states_recorded": null
+      }
+    ]
+  }
+}

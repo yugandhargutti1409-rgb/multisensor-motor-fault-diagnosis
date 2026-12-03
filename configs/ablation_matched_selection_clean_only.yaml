@@ -1,0 +1,26 @@
+# Matched checkpoint-selection ablation (clean_only). PREPARED, NOT RUN.
+# Purpose: in the original study (configs/full.yaml) standard fusion selected its checkpoint on clean
+# validation macro-F1, masked fusion on the mean over three sensor states, so "masked vs standard
+# fusion" mixed training-time masking with a different selection objective. Here both fusion models use
+# the SAME rule (clean_only):
+#   fusion_masked is retrained with the standard model's objective (both sensors present only);
+#   cnn_vib, cnn_cur and fusion_std checkpoints are reused unchanged.
+# Same data, preprocessing, bearing splits (fingerprint 217276c1e8ba867a), seeds and training budget
+# (Adam 1e-3, <= 25 epochs, patience 5, batch 128) as configs/full.yaml. Protocol A only; evaluated on
+# clean / vibration missing / current missing. See docs/reproducibility.md for commands and the
+# compute estimate.
+name: ablation_matched_selection_clean_only
+seed: 0
+dataset:
+  kind: paderborn
+  raw_root: data/raw/paderborn/extracted
+  task: 3class
+preprocessing: {target_fs: 16000, window_s: 0.256, overlap: 0.0, max_train_windows_per_recording: 8}
+splits:
+  n_outer_folds: 6
+  val_bearings_per_class: {healthy: 1, outer_ring: 2, inner_ring: 2}
+  heldout_condition: N09_M07_F10
+neural: {max_epochs: 25, patience: 5, seeds: [0, 1, 2], threads: 6, lr_grid: [0.001], checkpoint_selection: clean_only}
+disturbances: {only_scenarios: [clean, vib_missing, cur_missing]}
+protocols: [A]
+benchmark: {warmup: 50, iters: 500, threads: 1}
